@@ -1,14 +1,9 @@
 class Solution {
     public int missingNumber(int[] nums) {
-        Arrays.sort(nums);
-        int check = 0;
+        int xor = nums.length;
         for(int i = 0; i < nums.length; i++) {
-            if(nums[i] == check) {
-                check++;
-            } else {
-                return check;
-            }
+            xor = xor ^ i ^ nums[i];
         }
-        return check;
+        return xor;
     }
 }
