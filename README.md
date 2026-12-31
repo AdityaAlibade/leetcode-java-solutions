@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0713-subarray-product-less-than-k](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/0724-find-pivot-index) |
 | [0735-asteroid-collision](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/0735-asteroid-collision) |
+| [0739-daily-temperatures](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/0739-daily-temperatures) |
 | [0835-image-overlap](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/0835-image-overlap) |
 | [0875-koko-eating-bananas](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/0877-stone-game) |
@@ -412,6 +413,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/0496-next-greater-element-i) |
 | [0735-asteroid-collision](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/0735-asteroid-collision) |
+| [0739-daily-temperatures](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/0739-daily-temperatures) |
 | [1021-remove-outermost-parentheses](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/1021-remove-outermost-parentheses) |
 | [2000-reverse-prefix-of-word](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/2000-reverse-prefix-of-word) |
 | [2390-removing-stars-from-a-string](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/2390-removing-stars-from-a-string) |
@@ -562,6 +564,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/0496-next-greater-element-i) |
+| [0739-daily-temperatures](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/0739-daily-temperatures) |
 ## Queue
 |  |
 | ------- |
