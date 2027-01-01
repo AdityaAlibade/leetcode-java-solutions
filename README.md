@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0605-can-place-flowers](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/0605-can-place-flowers) |
 | [0622-design-circular-queue](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/0622-design-circular-queue) |
 | [0628-maximum-product-of-three-numbers](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/0628-maximum-product-of-three-numbers) |
+| [0641-design-circular-deque](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/0641-design-circular-deque) |
 | [0643-maximum-average-subarray-i](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/0704-binary-search) |
 | [0705-design-hashset](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/0705-design-hashset) |
@@ -453,6 +454,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/0141-linked-list-cycle) |
 | [0206-reverse-linked-list](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/0206-reverse-linked-list) |
 | [0622-design-circular-queue](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/0622-design-circular-queue) |
+| [0641-design-circular-deque](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/0641-design-circular-deque) |
 | [0705-design-hashset](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/0706-design-hashmap) |
 | [0876-middle-of-the-linked-list](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/0876-middle-of-the-linked-list) |
@@ -482,6 +484,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [0622-design-circular-queue](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/0622-design-circular-queue) |
+| [0641-design-circular-deque](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/0641-design-circular-deque) |
 | [0705-design-hashset](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/0706-design-hashmap) |
 ## Hash Function
@@ -579,6 +582,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/0239-sliding-window-maximum) |
 | [0622-design-circular-queue](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/0622-design-circular-queue) |
+| [0641-design-circular-deque](https://github.com/AdityaAlibade/leetcode-java-solutions/tree/master/0641-design-circular-deque) |
 ## Monotonic Queue
 |  |
 | ------- |
